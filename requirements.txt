@@ -1,0 +1,8 @@
+PyQt5>=5.15,<6
+pyqtgraph>=0.13,<1
+opencv-python>=4.8
+numpy>=1.26,<3
+scipy>=1.12,<2
+PyWavelets>=1.5
+matplotlib>=3.8
+jupyter
